@@ -4,6 +4,7 @@ import Link from "next/link";
 import { FaInstagram, FaFacebook, FaYoutube, FaLinkedin, FaTiktok, FaPinterest } from "react-icons/fa";
 import { HiMail } from "react-icons/hi";
 import { useSocialLinks } from "../SocialLinksProvider";
+import ChatWidget from "../ui/ChatWidget";
 
 const navLinks = [
   { label: "Portfolio", href: "/portfolio" },
@@ -121,6 +122,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
+      <ChatWidget />
     </footer>
   );
 }
